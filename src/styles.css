@@ -426,6 +426,7 @@
 .service-tile {
   min-height: 190px;
   border-top: 4px solid var(--brand-orange);
+  border-radius: var(--radius);
   padding: 26px 26px 30px;
   background-color: var(--surface-soft);
 }
