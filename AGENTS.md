@@ -28,3 +28,6 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project decisions
+- Store user-approved website videos in a dedicated public Lovable Cloud Storage bucket so pages can stream stable public URLs without bundling large video files.
